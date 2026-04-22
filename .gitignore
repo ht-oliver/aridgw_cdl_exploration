@@ -3,6 +3,8 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+/gw_data
+/cdl_data
 # C extensions
 *.so
 
